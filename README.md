@@ -33,8 +33,8 @@
 ### :zap: Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#82](https://github.com/tobiaswild/bitbucket-review-reset/pull/82#issuecomment-7800063712) in [tobiaswild/bitbucket-review-reset](https://github.com/tobiaswild/bitbucket-review-reset)
-2. 🎉 Merged PR [#81](https://github.com/tobiaswild/bitbucket-review-reset/pull/81) in [tobiaswild/bitbucket-review-reset](https://github.com/tobiaswild/bitbucket-review-reset)
+1. 💪 Opened PR [#86](https://github.com/tobiaswild/bitbucket-review-reset/pull/86) in [tobiaswild/bitbucket-review-reset](https://github.com/tobiaswild/bitbucket-review-reset)
+2. 🎉 Merged PR [#85](https://github.com/tobiaswild/bitbucket-review-reset/pull/85) in [tobiaswild/bitbucket-review-reset](https://github.com/tobiaswild/bitbucket-review-reset)
 <!--END_SECTION:activity-->
 
 ---
